@@ -1,0 +1,6 @@
+{
+  "routes": [
+    { "path": "/", "title": "COSMOSIS" },
+    { "path": "/frames/", "title": "Framework Literacy" }
+  ]
+}
